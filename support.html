@@ -10,17 +10,10 @@
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
+  <!-- monday shows this page in an iframe as the app's how-to-use page, which may not link to other pages of the site. -->
   <header class="site-header">
     <div class="header-inner">
-      <a class="brand" href="./"><img src="images/icon-192.png" alt="" width="40" height="40">Labelsight</a>
-      <nav aria-label="Main">
-        <ul>
-          <li><a href="./">Home</a></li>
-          <li><a href="support.html" aria-current="page">Support</a></li>
-          <li><a href="privacy.html">Privacy</a></li>
-          <li><a href="terms.html">Terms</a></li>
-        </ul>
-      </nav>
+      <p class="brand"><img src="images/icon-192.png" alt="" width="40" height="40">Labelsight</p>
     </div>
   </header>
 
@@ -28,15 +21,33 @@
     <h1>Support and how to use</h1>
     <p class="lead">Write to <a href="mailto:support@labelsight.web.id">support@labelsight.web.id</a> with the board or item you were checking and what you saw. Please don't send passwords or API tokens; Labelsight never needs them.</p>
 
+    <h2>Before you start</h2>
+    <ul>
+      <li>A monday.com account where you can install apps. If only admins can install apps in your account, ask an admin.</li>
+      <li>A board with at least one status column. On Pro, Labelsight also checks the board's updates.</li>
+    </ul>
+    <p>There is nothing to set up: no API key, no settings and no account with us.</p>
+
+    <h2>Install</h2>
+    <ol>
+      <li>In monday, open the apps marketplace and search for Labelsight Accessibility Check.</li>
+      <li>Choose Install and follow monday's steps.</li>
+    </ol>
+
     <h2>How to use Labelsight</h2>
     <h3>Check a board</h3>
     <ol>
       <li>Open a board in monday and add a view with the + button next to the board's view tabs.</li>
-      <li>Choose Labelsight from your apps. The check starts right away.</li>
+      <li>Choose Labelsight from your apps. The first time, a welcome page lists these steps; press Check this board.</li>
       <li>Read the summary at the top first. It names the one problem to fix first and gives each part a score out of 100.</li>
       <li>Use the Status labels and Updates tabs for the full list. Each problem says how serious it is (High, Medium or Low) and what to change.</li>
       <li>After you change something in monday, press Check again.</li>
     </ol>
+    <figure>
+      <img src="images/board-overview.png" width="1920" height="960"
+        alt="Labelsight in a monday board view with demo data. The summary says &quot;Working on it&quot; is hard to read, shows the current orange label next to a suggested dark red one, and scores status labels 48 and updates 56 out of 100.">
+      <figcaption>The summary after a check, on a made-up example board.</figcaption>
+    </figure>
 
     <h3>Check one item (Pro)</h3>
     <ol>
@@ -73,7 +84,7 @@
     <h3>Does Labelsight change my board?</h3>
     <p>No. It only has read access. You change label colors and update text yourself in monday.</p>
     <h3>Does my board content leave monday?</h3>
-    <p>The check runs in your browser. Labelsight reads the board through monday's API as the signed-in user, doesn't store the results, and doesn't send your content to any other server. See the <a href="privacy.html">privacy policy</a>.</p>
+    <p>The check runs in your browser. Labelsight reads the board through monday's API as the signed-in user, doesn't store the results, and doesn't send your content to any other server. The full privacy policy is at labelsight.web.id/privacy.html.</p>
     <h3>Why can't I see the update check?</h3>
     <p>Checking updates and the Labelsight tab on items are part of Pro and of the 14-day trial.</p>
 
@@ -84,9 +95,6 @@
   <footer class="site-footer">
     <ul>
       <li><a href="mailto:support@labelsight.web.id">support@labelsight.web.id</a></li>
-      <li><a href="./">Home</a></li>
-      <li><a href="privacy.html">Privacy policy</a></li>
-      <li><a href="terms.html">Terms of service</a></li>
     </ul>
   </footer>
 </body>
