@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Labelsight: accessibility check for monday.com boards</title>
+  <meta name="description" content="Labelsight checks monday.com status labels and updates for text that is hard to read or tell apart, and tells you what to change.">
+  <link rel="icon" href="images/icon-32.png" sizes="32x32" type="image/png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="./"><img src="images/icon-192.png" alt="" width="40" height="40">Labelsight</a>
+      <nav aria-label="Main">
+        <ul>
+          <li><a href="./" aria-current="page">Home</a></li>
+          <li><a href="support.html">Support</a></li>
+          <li><a href="privacy.html">Privacy</a></li>
+          <li><a href="terms.html">Terms</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <h1>Find status labels and updates that are hard to read</h1>
+    <p class="lead">Labelsight is an app for monday.com boards. It checks status label colors and the text of updates for problems that make them hard to read or tell apart, then tells you what to change.</p>
+
+    <figure>
+      <img src="images/board-overview.png" width="1920" height="960" fetchpriority="high"
+        alt="Labelsight in a monday board view with demo data. The summary says &quot;Working on it&quot; is hard to read, shows the current orange label next to a suggested dark red one, and scores status labels 48 and updates 56 out of 100.">
+      <figcaption>Labelsight on a demo board.</figcaption>
+    </figure>
+
+    <h2>What it checks</h2>
+    <h3>Status labels</h3>
+    <ul>
+      <li>White text on a label color that is hard to read, with a suggested color from monday's palette</li>
+      <li>Labels with no name, and labels that share a color</li>
+      <li>Label pairs that look alike to people with red or green color blindness, shown side by side as they see them</li>
+    </ul>
+    <h3>Updates</h3>
+    <ul>
+      <li>Images without a description</li>
+      <li>Links like "click here" that don't say where they go</li>
+      <li>Instructions that rely on color or position alone</li>
+      <li>Text in all caps, fake headings, tables without headers, and long sentences</li>
+    </ul>
+    <p>Each problem is rated High, Medium or Low and comes with a suggested fix. You make the change yourself in monday: Labelsight only reads your board.</p>
+
+    <h2>Plans</h2>
+    <div class="plans">
+      <section class="plan" aria-labelledby="plan-free">
+        <h3 id="plan-free">Free</h3>
+        <p class="price">$0</p>
+        <p>Status label check in the board view.</p>
+      </section>
+      <section class="plan" aria-labelledby="plan-pro">
+        <h3 id="plan-pro">Pro</h3>
+        <p class="price">$12 a month per account, or $120 a year ($10 a month)</p>
+        <p>Everything in Free, plus the update check in the board view and a Labelsight tab on each item. Try Pro free for 14 days.</p>
+      </section>
+    </div>
+    <p>Prices are in US dollars. monday.com handles billing.</p>
+
+    <h2>Privacy</h2>
+    <p>The check runs in your browser. Labelsight reads your board through monday's API with read-only permissions, doesn't store your content, and doesn't send it to any other server. Details are in the <a href="privacy.html">privacy policy</a>.</p>
+
+    <p class="note">Automated check. It doesn't certify legal compliance.</p>
+  </main>
+
+  <footer class="site-footer">
+    <ul>
+      <li><a href="mailto:support@labelsight.web.id">support@labelsight.web.id</a></li>
+      <li><a href="support.html">Support</a></li>
+      <li><a href="privacy.html">Privacy policy</a></li>
+      <li><a href="terms.html">Terms of service</a></li>
+    </ul>
+  </footer>
+</body>
+</html>

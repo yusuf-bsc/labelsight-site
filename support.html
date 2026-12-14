@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Support and how to use: Labelsight</title>
+  <meta name="description" content="How to use Labelsight on monday.com boards, what it checks, what it doesn't, and how to reach support.">
+  <link rel="icon" href="images/icon-32.png" sizes="32x32" type="image/png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="./"><img src="images/icon-192.png" alt="" width="40" height="40">Labelsight</a>
+      <nav aria-label="Main">
+        <ul>
+          <li><a href="./">Home</a></li>
+          <li><a href="support.html" aria-current="page">Support</a></li>
+          <li><a href="privacy.html">Privacy</a></li>
+          <li><a href="terms.html">Terms</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <h1>Support and how to use</h1>
+    <p class="lead">Write to <a href="mailto:support@labelsight.web.id">support@labelsight.web.id</a> with the board or item you were checking and what you saw. Please don't send passwords or API tokens; Labelsight never needs them.</p>
+
+    <h2>How to use Labelsight</h2>
+    <h3>Check a board</h3>
+    <ol>
+      <li>Open a board in monday and add a view with the + button next to the board's view tabs.</li>
+      <li>Choose Labelsight from your apps. The check starts right away.</li>
+      <li>Read the summary at the top first. It names the one problem to fix first and gives each part a score out of 100.</li>
+      <li>Use the Status labels and Updates tabs for the full list. Each problem says how serious it is (High, Medium or Low) and what to change.</li>
+      <li>After you change something in monday, press Check again.</li>
+    </ol>
+
+    <h3>Check one item (Pro)</h3>
+    <ol>
+      <li>Open an item and use the + button in the row of tabs next to Updates.</li>
+      <li>Choose Labelsight. The tab checks the updates on that item.</li>
+    </ol>
+
+    <h3>Fix a status label</h3>
+    <p>Click any cell in the status column, choose Edit Labels, then change the color or type a name for the label. Labelsight names the column, the label and a suggested color for each problem.</p>
+
+    <h2>What Labelsight checks</h2>
+    <ul>
+      <li>Status columns: white text on each label color, labels with no name, labels that share a color, and pairs that look alike with red or green color blindness.</li>
+      <li>Updates (Pro): the newest 500 updates on a board, or the newest 500 on an item. It looks for images without a description, vague link text, instructions that rely on color or position, text in all caps, fake headings, tables without headers, low-contrast text colors and long sentences.</li>
+    </ul>
+
+    <h2>What it doesn't check</h2>
+    <ul>
+      <li>Columns other than status columns, item names, group names and board names</li>
+      <li>Replies to updates, files, monday Docs, dashboards and forms</li>
+      <li>Updates beyond the newest 500</li>
+      <li>What an image shows: only whether it has a description</li>
+      <li>Blue-yellow color blindness</li>
+      <li>How monday itself works with a keyboard or screen reader</li>
+    </ul>
+    <p>Labelsight is an automated check. It catches common problems, can miss some, and doesn't certify legal compliance.</p>
+
+    <h2>Plans and billing</h2>
+    <p>Free checks status labels in the board view. Pro adds the update check and the Labelsight tab on items, for $12 a month per account or $120 a year. New subscribers can try Pro for 14 days. On Free, the Updates tab has an Upgrade to Pro button that opens monday's plan page. monday.com handles payment, renewal and cancellation.</p>
+
+    <h2>Questions</h2>
+    <h3>Does Labelsight make us compliant with the European Accessibility Act?</h3>
+    <p>No. Labelsight checks status labels and update text on monday boards, finds common problems and suggests fixes. It doesn't certify legal compliance, and it doesn't check anything outside monday.</p>
+    <h3>Does Labelsight change my board?</h3>
+    <p>No. It only has read access. You change label colors and update text yourself in monday.</p>
+    <h3>Does my board content leave monday?</h3>
+    <p>The check runs in your browser. Labelsight reads the board through monday's API as the signed-in user, doesn't store the results, and doesn't send your content to any other server. See the <a href="privacy.html">privacy policy</a>.</p>
+    <h3>Why can't I see the update check?</h3>
+    <p>Checking updates and the Labelsight tab on items are part of Pro and of the 14-day trial.</p>
+
+    <h2>Known issue</h2>
+    <p>In the tab list, the first press of an arrow key after moving to a tab with Tab doesn't move; press it again. This comes from monday's component library.</p>
+  </main>
+
+  <footer class="site-footer">
+    <ul>
+      <li><a href="mailto:support@labelsight.web.id">support@labelsight.web.id</a></li>
+      <li><a href="./">Home</a></li>
+      <li><a href="privacy.html">Privacy policy</a></li>
+      <li><a href="terms.html">Terms of service</a></li>
+    </ul>
+  </footer>
+</body>
+</html>
